@@ -1,0 +1,110 @@
+/* =====================
+   NETFLIX FAQ SECTION
+===================== */
+
+.accordion {
+    background-color: black;
+    max-width: 900px;
+    margin: 60px auto;
+  }
+  
+  /* Accordion item */
+  .accordion-item {
+    background-color: #2d2d2d;
+    border: none;
+    margin-bottom: 8px;
+  }
+  
+  /* Question button */
+  .accordion-button {
+    background-color: #2d2d2d;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 24px;
+  
+    /* 🔥 FORCE LEFT ALIGN */
+    text-align: left;
+    justify-content: flex-start;
+  
+    box-shadow: none;
+  }
+  
+  /* Hover effect */
+  .accordion-button:hover {
+    background-color: #414141;
+  }
+  
+  /* Remove Bootstrap focus ring */
+  .accordion-button:focus {
+    box-shadow: none;
+  }
+  
+  /* ❌ REMOVE ALL ICONS */
+  .accordion-button::after {
+    display: none;
+  }
+  
+  .accordion-button::before {
+    display: none;
+  }
+  
+  /* Answer body */
+  .accordion-body {
+    background-color: #2d2d2d;
+    color: white;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    padding: 24px;
+  
+    /* 🔥 LEFT ALIGN TEXT */
+    text-align: left;
+  }
+
+
+  /* Keep accordion text color same always */
+.accordion-button {
+    color: white !important;
+    background-color: #2d2d2d;
+  }
+  
+  /* When accordion is OPEN */
+  .accordion-button:not(.collapsed) {
+    color: white !important;          /* 🔥 STOP color change */
+    background-color: #2d2d2d;
+  }
+  
+  /* Remove Bootstrap active/hover color change */
+  .accordion-button:hover,
+  .accordion-button:focus {
+    color: white !important;
+    background-color: #414141;
+    box-shadow: none;
+  }
+  
+  /* Body text color */
+  .accordion-body {
+    color: white;
+  }
+  
+  
+  /* =====================
+     RESPONSIVE
+  ===================== */
+  
+  @media (max-width: 768px) {
+    .accordion {
+      margin: 40px 16px;
+    }
+  
+    .accordion-button {
+      font-size: 1.1rem;
+      padding: 18px;
+    }
+  
+    .accordion-body {
+      font-size: 1rem;
+      padding: 18px;
+    }
+  }
+  

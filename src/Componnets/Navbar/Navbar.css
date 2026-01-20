@@ -1,0 +1,77 @@
+/* ===== NAVBAR ===== */
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    background: transparent;
+  }
+  
+  /* ===== LOGO ===== */
+  nav span img {
+    cursor: pointer;
+  }
+  
+ 
+nav > div {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-right: 150px;   /* ✅ ADD THIS */
+  }
+  
+  
+  /* ===== LANGUAGE SELECT ===== */
+  nav select {
+    background: white;
+    color: black;
+    border: 1px solid #aaa;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+  }
+  
+  /* Dropdown arrow color fix */
+  nav select option {
+    color: black;
+  }
+  
+  /* ===== SIGN IN BUTTON ===== */
+  .btn-red-sm {
+    background-color: #e50914;
+    color: #ffffff;
+    border: none;
+    padding: 7px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .btn-red-sm:hover {
+    background-color: #f6121d;
+  }
+  
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 768px) {
+    nav {
+      padding: 16px 20px;
+    }
+  
+    nav select {
+      padding: 5px 8px;
+      font-size: 13px;
+    }
+  
+    .btn-red-sm {
+      padding: 6px 12px;
+      font-size: 13px;
+    }
+  }
+  
